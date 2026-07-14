@@ -97,7 +97,7 @@ Kolmogorov-Smirnov testi sonucunda lognormal dağılım reddedilmiş, uniform da
 
 Analizin teorik açıklamalarını, R çıktılarını, simülasyon grafiğini ve ayrıntılı yorumlarını aşağıdaki raporda inceleyebilirsiniz:
 
-[Proje raporunu görüntüle](monte-carlo-insurance-risk-analysis-report(1).pdf)
+[Proje raporunu görüntüle](monte-carlo-insurance-risk-analysis-report.pdf)
 
 ## Proje Hakkında
 
